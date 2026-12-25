@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated: December 25 2026]**
+**Last updated: December 25 2026**
 
 This Privacy Policy describes how Zakariyya Shah, doing business as **Watchdog** ("Watchdog," "we," "us," or "our"), collects, uses, discloses, and protects your personal information when you use the Watchdog mobile application (the "App") and related services (together, the "Services").
 
