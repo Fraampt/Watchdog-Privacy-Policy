@@ -1,12 +1,13 @@
 # Privacy Policy
 
-**Last updated: [December 25 2026]**
+**Last updated: December 25 2026]**
 
-This Privacy Policy describes how [Zakariyya Shah], doing business as **Watchdog** ("Flipper," "we," "us," or "our"), collects, uses, discloses, and protects your personal information when you use the Flipper mobile application (the "App") and related services (together, the "Services").
+This Privacy Policy describes how Zakariyya Shah, doing business as **Watchdog** ("Watchdog," "we," "us," or "our"), collects, uses, discloses, and protects your personal information when you use the Watchdog mobile application (the "App") and related services (together, the "Services").
 
-Flipper helps you watch online marketplaces for items you want. You create saved searches, and we notify you when new matching listings appear.
+Watchdog helps you watch online marketplaces for items you want. You create saved searches, and we notify you when new matching listings appear.
 
-If you have questions or concerns, contact us at **[PRIVACY EMAIL]**.
+If you have questions or concerns, contact us at **app.watchdog.support@gmail.com
+**.
 
 ---
 
@@ -57,7 +58,7 @@ We collect the following when you create an account and use the App:
 - **Chosen city and search radius**: the city you select from a list for each search. This is approximate location; we do not use GPS.
 - **Saved listings**: marketplace listings you choose to save.
 - **Support chat messages**: messages you send us through Help & Support in the App.
-- **Onboarding survey answers**: optional answers, such as how you heard about Flipper and what you mostly buy.
+- **Onboarding survey answers**: optional answers, such as how you heard about Watchdog and what you mostly buy.
 
 **Sensitive information.** We do not process sensitive personal information (for example, health data, government ID numbers, biometric data, or precise geolocation).
 
@@ -181,7 +182,7 @@ However, no electronic transmission or storage method is 100% secure, and we can
 
 ## 8. Is Your Information Transferred Internationally?
 
-Our servers and service providers are located in the **United States** [ADD YOUR SUPABASE REGION'S COUNTRY IF DIFFERENT]. If you access the App from outside the United States, including from the EU, UK, or Canada, your information will be transferred to, stored, and processed in the United States.
+Our servers and service providers are located in the **United States**. If you access the App from outside the United States, including from the EU, UK, or Canada, your information will be transferred to, stored, and processed in the United States.
 
 For transfers of personal information from the EU or UK, we rely on the **European Commission's Standard Contractual Clauses** (and the UK equivalent). They are incorporated into our service providers' data processing agreements and require recipients to protect your information in line with European data protection laws.
 
@@ -191,7 +192,8 @@ For transfers of personal information from the EU or UK, we rely on the **Europe
 
 The App is not directed to children. We do not knowingly collect personal information from children under 13 (or under 16 in the EU/UK).
 
-If we learn that we have collected personal information from a child below these ages, we will delete it promptly. If you believe we may have collected such information, contact us at **[PRIVACY EMAIL]**.
+If we learn that we have collected personal information from a child below these ages, we will delete it promptly. If you believe we may have collected such information, contact us at **app.watchdog.support@gmail.com
+**.
 
 ---
 
@@ -213,7 +215,8 @@ We provide access to your personal information where your local privacy law gran
 
 **Account information.** You can review and update your searches, saved listings, and notification settings at any time in the App, and you can delete your account (see Section 11).
 
-**Exercising your rights.** Email us at **[PRIVACY EMAIL]**, message us through **Help & Support** in the App, or delete your account directly in the App. We will respond in accordance with applicable law.
+**Exercising your rights.** Email us at **app.watchdog.support@gmail.com
+**, message us through **Help & Support** in the App, or delete your account directly in the App. We will respond in accordance with applicable law.
 
 If you are in the EU or UK and believe we are unlawfully processing your information, you have the right to complain to your local data protection authority. In the UK, that is the Information Commissioner's Office.
 
@@ -233,9 +236,10 @@ This permanently deletes your account and all associated data, including:
 
 Deletion takes effect immediately and cannot be undone.
 
-If you signed in with Apple, we also revoke Flipper's access to your Apple ID when you delete your account. Usage analytics already collected may be retained by our analytics provider in de-identified or aggregated form.
+If you signed in with Apple, we also revoke Watchdog's access to your Apple ID when you delete your account. Usage analytics already collected may be retained by our analytics provider in de-identified or aggregated form.
 
-You can also request deletion by contacting us at **[PRIVACY EMAIL]**.
+You can also request deletion by contacting us at **app.watchdog.support@gmail.com
+**.
 
 ---
 
@@ -295,18 +299,21 @@ Depending on your state, you may have the right to:
 
 You can submit a request:
 
-- by email: **[PRIVACY EMAIL]**
+- by email: **app.watchdog.support@gmail.com
+**
 - in the App: through **Help & Support** in Settings, or by deleting your account in Settings
 
 We will verify your identity before fulfilling a request, usually by confirming the request comes from the email address or account associated with your data. You may use an authorized agent where permitted by law; we may ask for proof of authorization.
 
 ### Appeals
 
-If we decline to act on your request, you may appeal our decision by emailing **[PRIVACY EMAIL]**. We will tell you in writing what action we took in response to the appeal, and the reasons. If your appeal is denied, you may contact your state attorney general.
+If we decline to act on your request, you may appeal our decision by emailing **app.watchdog.support@gmail.com
+**. We will tell you in writing what action we took in response to the appeal, and the reasons. If your appeal is denied, you may contact your state attorney general.
 
 ### California "Shine the Light" Law
 
-California residents may request, once a year and free of charge, information about the categories of personal information (if any) we disclosed to third parties for their direct marketing purposes in the previous calendar year. **We do not disclose personal information to third parties for their direct marketing purposes.** To make a request, email **[PRIVACY EMAIL]**.
+California residents may request, once a year and free of charge, information about the categories of personal information (if any) we disclosed to third parties for their direct marketing purposes in the previous calendar year. **We do not disclose personal information to third parties for their direct marketing purposes.** To make a request, email **app.watchdog.support@gmail.com
+**.
 
 ### Financial incentives
 
@@ -322,11 +329,13 @@ We do not offer financial incentives in exchange for your personal information.
 - request correction of it
 - withdraw consent to its processing, subject to legal or contractual restrictions
 
-Contact us at **[PRIVACY EMAIL]** to make a request. If you are not satisfied with our response, you may contact the Office of the Privacy Commissioner of Canada.
+Contact us at **app.watchdog.support@gmail.com
+** to make a request. If you are not satisfied with our response, you may contact the Office of the Privacy Commissioner of Canada.
 
 **EU and UK.** See Sections 3, 8, and 10.
 
-**Other regions.** If you live elsewhere, you may have similar rights under local law. Contact us at **[PRIVACY EMAIL]** and we will honor requests as required by applicable law.
+**Other regions.** If you live elsewhere, you may have similar rights under local law. Contact us at **app.watchdog.support@gmail.com
+** and we will honor requests as required by applicable law.
 
 ---
 
@@ -340,9 +349,10 @@ We may update this Privacy Policy from time to time. The updated version will ca
 
 If you have questions or comments about this policy, contact:
 
-**[YOUR FULL LEGAL NAME]**, doing business as **Flipper**
-[CITY, PROVINCE/STATE, COUNTRY]
-Email: **[PRIVACY EMAIL]**
+**Zakariyya Shah**, doing business as **Watchdog**
+Canada
+Email: **app.watchdog.support@gmail.com
+**
 
 ---
 
@@ -350,4 +360,5 @@ Email: **[PRIVACY EMAIL]**
 
 You can review and update most of your information directly in the App. You can also delete your account and all associated data at any time in **Settings → Delete Account**.
 
-To request access to, correction of, or deletion of your personal information, or to ask any other privacy question, email **[PRIVACY EMAIL]** or message us through **Help & Support** in the App. We will respond in accordance with applicable law.
+To request access to, correction of, or deletion of your personal information, or to ask any other privacy question, email **app.watchdog.support@gmail.com
+** or message us through **Help & Support** in the App. We will respond in accordance with applicable law.
